@@ -6,15 +6,11 @@
     "source_name": "qiyoujiage.com (Beijing benchmark page)",
     "source_url": "http://www.qiyoujiage.com/beijing.shtml",
     "window_days": 365,
-    "updated_at": "2026-12-02T03:24:34+08:00",
+    "updated_at": "2026-12-03T08:33:45+08:00",
     "bootstrap_source": "Eastmoney datacenter oil reports",
-    "bootstrap_used": false
+    "bootstrap_used": true
   },
   "prices": [
-    {
-      "date": "2025-12-03",
-      "price": 6.89
-    },
     {
       "date": "2025-12-04",
       "price": 6.89
@@ -1464,7 +1460,15 @@
       "price": 8.02
     },
     {
+      "date": "2026-12-01",
+      "price": 8.02
+    },
+    {
       "date": "2026-12-02",
+      "price": 8.02
+    },
+    {
+      "date": "2026-12-03",
       "price": 8.02
     }
   ]
