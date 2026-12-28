@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T16:54:47+08:00",
+  "updated_at": "2026-12-28T17:52:32+08:00",
   "source": {
     "name": "qiyoujiage.com (Beijing benchmark page)",
     "url": "http://www.qiyoujiage.com/beijing.shtml"
@@ -12,7 +12,7 @@
     "window_days": 365,
     "sample_size": 365,
     "price_percentile": 35.89,
-    "bargain_index": 64.66,
+    "bargain_index": 64.93,
     "decision": "HOLD",
     "decision_zh": "按需加油",
     "decision_text": "当前价格处于中位区间，可按需补能。",
@@ -21,18 +21,18 @@
     "period_percentiles": {
       "past_30_days": {
         "label": "过去30天",
-        "value": 6.67,
+        "value": 10.0,
         "sample_size": 30
       },
       "this_month": {
         "label": "本月",
-        "value": 7.41,
-        "sample_size": 27
+        "value": 10.71,
+        "sample_size": 28
       },
       "this_quarter": {
         "label": "本季度",
-        "value": 2.27,
-        "sample_size": 88
+        "value": 3.37,
+        "sample_size": 89
       },
       "past_120_days": {
         "label": "过去120天",
@@ -46,10 +46,6 @@
     "bootstrap_used": false
   },
   "history_tail": [
-    {
-      "date": "2026-11-28",
-      "price": 8.02
-    },
     {
       "date": "2026-11-29",
       "price": 8.02
@@ -164,6 +160,10 @@
     },
     {
       "date": "2026-12-27",
+      "price": 7.8
+    },
+    {
+      "date": "2026-12-28",
       "price": 7.8
     }
   ]
